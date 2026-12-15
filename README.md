@@ -39,6 +39,8 @@ This project covers two modules:
 
 John the Ripper was installed along with its GUI, **Johnny**, which was pointed to `john.exe`. For each locked PDF, the password hash was extracted (`$pdf$...` format), loaded into Johnny as a password file, and attacked using Johnny's built-in wordlist.
 
+![PDF hash extraction result for Part 1](screenshot/PM1-Hash-Extraction-PDF1.jpg)
+
 ### Round 1: Simple password
 
 Johnny recovered the password `password1` from the first hash.
