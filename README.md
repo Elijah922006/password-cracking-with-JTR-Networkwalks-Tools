@@ -77,7 +77,7 @@ The same three rounds were completed using browser-based PDF hash extraction and
 2. The extracted hash was pasted into the NetworkWalks **Password Cracker** ([networkwalks.com/password-cracker](https://networkwalks.com/password-cracker/)), which runs a dictionary attack against it using a built-in wordlist — the same approach John the Ripper uses.
 3. Each recovered password was used to unlock the corresponding PDF and capture its flag.
 
-![PDF hash extraction result](screenshot/NW-Hash-Extraction-PDF1.jpg)
+
 
 ### Round 1: Simple password
 
